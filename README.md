@@ -112,8 +112,9 @@ If a vendor cannot hand you a Sandbox key before a pricing conversation, that is
 
 Webhook plumbing is not glamorous, but it is where freight integrations either become an invisible asset or a permanent exception queue. Verify signatures on the raw body, dedupe on event id, keep an API backfill for truth, and scope modules up front. Then the interesting work — exceptions, ETAs, evidence, compliance — happens on solid ground.
 
-Docs, SDKs (TypeScript, Python, Go, PHP, Java) and a Sandbox key: [ZymeUp developers](https://www.zymeup.com/developers?utm_source=devto&utm_medium=organic_content&utm_campaign=zymeup_b2b_20261229&utm_content=shipment_tracking_webhook).
+Docs, SDKs (TypeScript, Python, Go, PHP, Java) and a Sandbox key: [ZymeUp developers](https://www.zymeup.com/developers?utm_source=github_repo&utm_medium=organic_content&utm_campaign=zymeup_b2b_20261229&utm_content=shipment_tracking_webhook).
 
-If you are evaluating this for a 2027 integration and need a scoped quote rather than a self-serve plan: [talk to the team](https://www.zymeup.com/contact?utm_source=devto&utm_medium=organic_content&utm_campaign=zymeup_b2b_20261229&utm_content=shipment_tracking_webhook).
+If you are evaluating this for a 2027 integration and need a scoped quote rather than a self-serve plan: [talk to the team](https://www.zymeup.com/contact?utm_source=github_repo&utm_medium=organic_content&utm_campaign=zymeup_b2b_20261229&utm_content=shipment_tracking_webhook).
 
 *Written from the integration side. No pricing, no customer logos, no invented benchmarks — the API surface described above is the documented one.*
+
